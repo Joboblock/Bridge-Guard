@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.bridgeguard.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"BlockPlaceMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
